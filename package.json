@@ -1,0 +1,26 @@
+{
+	"name": "pi-request-id",
+	"version": "0.1.0",
+	"description": "Pi extension that displays the latest provider x-request-id below the editor.",
+	"type": "module",
+	"keywords": [
+		"pi-package"
+	],
+	"license": "MIT",
+	"scripts": {
+		"typecheck": "tsc --noEmit"
+	},
+	"pi": {
+		"extensions": [
+			"./extensions/index.ts"
+		]
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*"
+	},
+	"devDependencies": {
+		"@earendil-works/pi-coding-agent": "^0.75.5",
+		"@types/node": "^24.0.0",
+		"typescript": "^5.9.3"
+	}
+}
