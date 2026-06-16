@@ -1,6 +1,6 @@
 {
 	"name": "pi-request-id",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"description": "Pi extension that displays the latest provider x-request-id below the editor.",
 	"type": "module",
 	"keywords": [
